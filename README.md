@@ -21,7 +21,7 @@ The application uses NLP techniques to preprocess text data, TF-IDF to transform
 - Model Persistence: Uses saved ".pkl" files to load the trained model and vectorizer.
 
 🛠️ Technology Stack
-
+```
 Technology| Purpose
 Python| Core programming language
 Pandas| Data manipulation and analysis
@@ -32,7 +32,7 @@ TF-IDF| Text feature extraction
 Multinomial Naive Bayes| Classification algorithm
 Streamlit| Web application development
 Pickle| Model serialization
-
+```
 📂 Project Structure
 ```
 Sms-Spam-Detection/
@@ -122,7 +122,7 @@ http://localhost:8501
 5. View the classification result: Spam or Not Spam (Ham).
 
 📊 Model Information
-
+```
 Component| Description
 Problem Type| Binary Text Classification
 Learning Type| Supervised Machine Learning
@@ -131,7 +131,7 @@ Feature Extraction| TF-IDF Vectorization
 Preprocessing| Tokenization, Stopword Removal, Stemming
 Input| SMS Text Message
 Output| Spam / Ham
-
+```
 🔮 Future Enhancements
 
 - Improve model performance using additional datasets.
